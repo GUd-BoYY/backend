@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>University Registration Form</h1>
+    <p>Please fill out the form below to register.</p>
+    <hr>
+    <form action="index.html">
+    <H2>Personal Details</H2>
+    
+    <label for="Firstname">First Name :</label>
+    <input type="text" name="Username" placeholder="e.g.,Arjun" id="Firstname" required>
+    <br><br>
+    <Label for="lastname">Last Name:</Label>
+    <input type="text" id="lastname" placeholder="e.g.,Kumar" name="lastname">
+    <br><br>
+    <Label for="dob">Date Of Birth:</Label>
+    <input type="date" name="dateofbirth" id="dob">
+    <br><br>
+    <label>Gender:</label>
+    <br>
+     <input type="radio"name="gender"id="male"value="male">
+     <label for="male">Male</label>
+     <br>
+     <input type="radio"name="gender" id="female"value="female">
+     <label for="female">Female</label>
+     <br>
+     <input type="radio"name="gender" id="other"value="other">
+     <label for="other">Other</label>
+     <br><br>
+     <label for="uploadphoto">Upload Your Photo:</label>
+     <br>
+     <input type="file" name="file" id="uploadphoto">
+     <br><br>
+     <hr>
+     <h2>Contact Information</h2>
+     
+     <label for="email">Email Address:</label>
+    <input type="email" name="email" id="email" placeholder="you@example.com">
+    <br><br>
+    <label for="phoneno">Phone Number:</label>
+    <input type="tel"name="phone no" id="phoneno"placeholder="e.g.,9178432010">
+    <br><br>
+    <label for="Address">Mailing Address:</label>
+    <br>
+    <textarea name="Address" id="Address" rows="5" cols="30"  placeholder="Street Address,city,state,ZIP code"></textarea>
+    <br><br>
+    <hr>
+    <h2>Academic Information</h2>
+    <label for="select">Select Your Course:</label>
+    <br>
+    <select name="Course" id="select" >
+        <option value="">--Choose a course--</option>
+        <option value="CSE">CSE</option>
+        <option value="ETC">ETC</option>
+        <option value="IT">IT</option>
+        <option value="CE">CE</option>
+        <option value="EEE">EEE</option>
+    </select>
+    <br><br>
+    <label for="extracurricular">Extracurricular Interests:</label>
+    <br>
+    <input type="checkbox" name="Interests" id="sports" value="sports">
+    <label for="sports">Sports</label>
+    <br>
+    <input type="checkbox" name="Interests" id="Music & Arts" value="Music & Arts">
+    <label for="Music & Arts">Music & Arts</label>
+    <br>
+    <input type="checkbox" name="Interests" id="Technology Clubs" value="Technology Clubs">
+    <label for="Technology Clubs">Technology Clubs</label>
+    <br>
+    <input type="checkbox" name="Interests" id="Volunteering" value="Volunteering">
+    <label for="Volunteering">Volunteering</label>
+    <br>
+    <br><hr>
+    <h2>Create Your Account</h2>
+    <label for="Pass">Create a Password:</label>
+    <input type="password" name="password" id="pass">
+    <br><br>
+    <label for="security">Security Qusetion</label>
+    <select name="security" id="security">
+        <option>Which is your favourite book ?</option>
+        <option >What was the name of your first pet?</option>
+    </select>
+    <br><br>
+    <label for="securityans">Security Answer:</label>
+    <input type="text" name="securityans"id="securityans">
+    <br><br><hr>
+    <button type="submit">Register</button>
+    <button type="reset">Clear Form</button>
+    </form>
+</body>
+</html>
