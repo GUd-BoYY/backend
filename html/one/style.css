@@ -1,0 +1,36 @@
+/* h1{
+    color: black;
+}
+h2{
+    color: blue;
+}
+label{
+    color: blue;
+} */
+html {
+  font-size: 16px; /* Set the base font size for the whole document */
+}
+
+body {
+  font-size: 1rem; /* The body text will be 16px */
+}
+
+h1 {
+  font-size: 5rem; /* The h1 will be 2.5 * 16px = 40px */
+}
+
+.small-text {
+  font-size: 0.875rem; /* The small text will be 0.875 * 16px = 14px */
+}
+ #js{
+    background-color: blue;
+ }
+ .heading{
+    color: brown;
+ }
+ /* h1{
+    font-style: italic;
+    font-size: 50px;
+    font-family:serif;
+    font-weight: bold;
+ } */
